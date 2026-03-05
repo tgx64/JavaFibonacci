@@ -11,7 +11,6 @@ public class Main {
             System.out.println("wrong number of args, exiting");
             return;
         }
-
         int input = Integer.parseInt(args[0]);
 
         fibForLoop(input);
@@ -41,7 +40,7 @@ public class Main {
 
     public static void fibForLoopKevin(int count){
         LinkedList<Integer> output = new LinkedList<>();
-        int a = 1;
+        int a = 1; //difference for starting at 1, 1...
         int b = 1;
         int temp;
 
@@ -73,5 +72,4 @@ public class Main {
             return count * factorial(count - 1);
         }
     }
-
 }
